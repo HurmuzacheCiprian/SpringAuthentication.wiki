@@ -1,8 +1,8 @@
 Welcome to the SpringAuthentication!
 
 
-*application.yml
-*custom:
+1 application.yml
+2 custom:
   header:
     authorization:
       name: ...
@@ -13,5 +13,5 @@ Welcome to the SpringAuthentication!
       secret: ...
       expiration: 30000
 
-*1.You can define custom headers with custom value
-*2.Custom secret key used at encoding
+3 1.You can define custom headers with custom value
+4 2.Custom secret key used at encoding
